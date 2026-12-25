@@ -1,1 +1,1 @@
-{"event": "verified_partial_pack", "problem_id": "PC-6316", "shards": 16, "checks": 16, "check_output_sha256": "249c23460392f89d0824746321d53197792a4d5b28f71ba895a9bc97ccd5e5e3"}
+{"event": "revised_partial_pack", "problem_id": "PC-6316", "valid_shards": 9, "withdrawn_invalid_shards": 7, "manifest_files": 19, "recomputed_group_stats": 342, "tamper_tests_rejected": 6, "check_output_sha256": "eed83b4b91edbd1987addf62b0bfd062b2e31a3b29237b8e92559adee60fa942"}
